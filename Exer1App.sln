@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.2.11415.280
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WinFormUI", "WinFormUI\WinFormUI.csproj", "{0424D6FE-50C2-4A52-B171-A18D4C06B6CA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BLL", "BLL\BLL.csproj", "{1702EC58-BD1B-48EB-B2BB-3EB33C08A33B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DAL", "DAL\DAL.csproj", "{94BE6F6B-D8D7-43D9-ABCD-F08A2AAC5ACA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0424D6FE-50C2-4A52-B171-A18D4C06B6CA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0424D6FE-50C2-4A52-B171-A18D4C06B6CA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0424D6FE-50C2-4A52-B171-A18D4C06B6CA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0424D6FE-50C2-4A52-B171-A18D4C06B6CA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1702EC58-BD1B-48EB-B2BB-3EB33C08A33B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1702EC58-BD1B-48EB-B2BB-3EB33C08A33B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1702EC58-BD1B-48EB-B2BB-3EB33C08A33B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1702EC58-BD1B-48EB-B2BB-3EB33C08A33B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{94BE6F6B-D8D7-43D9-ABCD-F08A2AAC5ACA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{94BE6F6B-D8D7-43D9-ABCD-F08A2AAC5ACA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{94BE6F6B-D8D7-43D9-ABCD-F08A2AAC5ACA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{94BE6F6B-D8D7-43D9-ABCD-F08A2AAC5ACA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {55A247D6-D323-4976-B986-37F05B4CED3F}
+	EndGlobalSection
+EndGlobal
